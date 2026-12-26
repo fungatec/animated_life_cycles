@@ -160,6 +160,7 @@ footer div{display:grid;gap:8px;max-width:80ch}footer p{overflow-wrap:anywhere}f
 #fuentes-vista h1{font-size:clamp(26px,3vw,38px)}#fuentes-vista h2{font-size:22px;font-weight:700;margin-top:24px}
 #fuentes-lista{display:grid;gap:12px}#fuentes-lista ul{list-style:none;margin:0;padding:0;display:grid;gap:18px}#fuentes-lista section ul{margin-top:12px}
 #fuentes-lista li p{max-width:80ch;overflow-wrap:anywhere}#fuentes-lista a{color:var(--cielo);text-underline-offset:3px}#fuentes-lista a:hover{color:#fff}
+#fuentes-vista .tipo{margin-top:24px}.tipo a{color:var(--cielo);text-underline-offset:3px}.tipo a:hover{color:#fff}
 #fuentes-lista .respalda{margin-top:4px;color:#c9e6f1}.respalda a{display:inline-block;padding:4px 6px 4px 0}
 #fuentes-lista details{background:#0C425B;border-radius:14px}#fuentes-lista details ul{padding:6px 20px 22px}
 summary{padding:14px 20px;font-weight:700;font-size:18px;cursor:pointer;border-radius:14px}summary:hover{background:#174a60}summary span{font-weight:400;font-size:14px;color:var(--cielo);margin-left:12px;white-space:nowrap}
