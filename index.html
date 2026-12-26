@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Ciclos de vida animados</title>
+<link rel="icon" href="img/isologo.svg">
+<link rel="stylesheet" href="css/tipografia.css">
+<link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+<button type="button" class="saltar" id="saltar">Saltar al contenido</button>
+<header class="barra">
+  <a href="#inicio" class="marca"><img src="img/isologo.svg" alt="FungaTec, ir al inicio" width="84" height="84"></a>
+  <nav aria-label="Principal"><a href="#inicio" id="nav-inicio">Inicio</a><button type="button" id="abrir-glosario">Glosario</button><a href="#fuentes" id="nav-fuentes">Fuentes</a><a href="https://fungatec.github.io/id/" target="_blank" rel="noopener" aria-label="FungaTec, redes y canales (se abre en otra pestaña)">FungaTec<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5H5v14h14v-3M13 4h7v7M20 4l-9 9"/></svg></a><button type="button" id="idioma" lang="en" aria-label="EN, switch to English" title="English">EN</button></nav>
+</header>
+<p class="revision">Versión de revisión, en espera de autorización por escrito. No difundir.</p>
+
+<main id="inicio-vista" tabindex="-1">
+  <svg id="hifas" viewBox="0 0 1280 1900" preserveAspectRatio="xMidYMin slice" aria-hidden="true"></svg>
+  <section class="portada">
+    <div class="portada-texto">
+      <h1>Ciclos de vida animados</h1>
+      <p>Sigue a los hongos paso a paso: sus esporas, sus núcleos y los lugares donde viven.</p>
+      <div class="acciones"><a class="boton" id="empezar" href="#ustilago/0">Empezar con el huitlacoche</a><button type="button" class="suave" id="ver-ciclos">Ver todos los ciclos</button></div>
+    </div>
+    <svg id="portada-dibujo" viewBox="0 0 560 560" role="group" aria-label="Los siete ciclos"></svg>
+  </section>
+  <div class="catalogo" id="catalogo"></div>
+  <section class="conoce">
+    <div><h2>Conoce FungaTec</h2><p>Encuentra en un solo lugar nuestras redes, canales y biblioteca abierta. Necesitas conexión a internet.</p></div>
+    <a class="boton suave" href="https://fungatec.github.io/id/" target="_blank" rel="noopener">Ver redes y canales<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5H5v14h14v-3M13 4h7v7M20 4l-9 9"/></svg></a>
+  </section>
+</main>
+
+<main id="fuentes-vista" tabindex="-1" hidden>
+  <h1>Fuentes y referencias</h1>
+  <p>La biología general se apoya en los manuales. Los datos propios de una especie, las cifras y los puntos discutidos se contrastaron con artículos; de la mayoría se consultó solo el resumen.</p>
+  <p>Los enlaces a las publicaciones necesitan conexión a internet.</p>
+  <div id="fuentes-lista"></div>
+</main>
+
+<main id="ciclo-vista" tabindex="-1" hidden>
+  <div class="titulo">
+    <div><h1 id="c-nombre"></h1><p id="c-taxon"></p></div>
+    <div class="modos" role="group" aria-label="Modo"><button type="button" id="m-explorar" aria-pressed="true">Explorar</button><button type="button" id="m-quiz" aria-pressed="false">Quiz</button></div>
+  </div>
+  <div class="rejilla">
+    <section class="escena" aria-label="Animación">
+      <p id="proy-nombre" aria-hidden="true"></p>
+      <div class="lienzo">
+        <svg id="lienzo" viewBox="0 0 480 460" role="group"></svg>
+        <span id="escala"></span>
+      </div>
+      <div class="controles" id="controles">
+        <button type="button" id="atras">Atrás</button>
+        <button type="button" id="repetir">Pausar</button>
+        <input type="range" id="avance" min="0" max="1000" value="0" aria-label="Avance de la animación">
+        <button type="button" id="siguiente" class="fuerte">Siguiente</button>
+        <button type="button" id="pantalla" aria-label="Pantalla completa" title="Pantalla completa"></button>
+      </div>
+    </section>
+    <section class="lectura" id="lectura" aria-live="polite">
+      <h2 id="p-nombre"></h2>
+      <p id="p-texto"></p>
+      <p id="p-fondo"></p>
+      <div class="opciones">
+        <label><input type="checkbox" id="o-fondo"> Más a fondo</label>
+        <label><input type="checkbox" id="o-etiquetas" checked> Etiquetas</label>
+        <button type="button" id="voz">Leer en voz alta</button>
+      </div>
+    </section>
+    <section class="lectura" id="quiz" hidden></section>
+    <section class="mapa" aria-label="Mapa del ciclo">
+      <button type="button" id="contexto"><svg id="contexto-dibujo" viewBox="-33 -33 66 66" aria-hidden="true"></svg><span>Contexto<b id="contexto-nombre"></b></span></button>
+      <svg id="mapa" viewBox="0 0 460 460"></svg>
+      <ul class="clave">
+        <li><i class="c1"></i>1n haploide</li><li><i class="c2"></i>n+n dicariótico</li><li><i class="c3"></i>2n diploide</li>
+      </ul>
+      <p class="nota">El arco representa pasos, no tiempo real.</p>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <img src="img/logo.svg" alt="FungaTec" width="120" height="120">
+  <div>
+    <p>Adaptación por autorizar por parte de la Dra. Meike Piepenbring. Basada en <cite>Animated life cycles</cite>, de M. Piepenbring y G. Klees, producida por G. M. Steinbeisser y S. A. Planz (Goethe BioLab, Universidad Goethe de Fráncfort).</p>
+    <p>Klees, G. y Piepenbring, M. (2017). Animated life cycles of fungi and plants with spores for teaching. <cite>Journal of Biological Education</cite>. https://doi.org/10.1080/00219266.2017.1285805</p>
+    <p>El ciclo de <cite>Pleurotus ostreatus</cite> sustituye al de <cite>Agaricus</cite> sp. de la obra original.</p>
+    <p>Versión piloto. Contenido pendiente de revisión.</p>
+    <p>© 2026 FungaTec. Todos los derechos reservados sobre el código y los dibujos de esta aplicación. No se permite copiarlos, modificarlos ni volver a publicarlos sin permiso escrito. Los derechos sobre la obra original son de sus titulares.</p>
+  </div>
+</footer>
+
+<dialog id="glosario" aria-labelledby="g-titulo">
+  <div class="g-cabeza">
+    <form method="dialog"><h2 id="g-titulo">Glosario</h2><button id="g-cerrar">Cerrar</button></form>
+    <input type="search" id="g-buscar" placeholder="Buscar un término" aria-label="Buscar un término" autocomplete="off">
+    <div class="g-filtro"><select id="g-ciclo" aria-label="Mostrar los términos de"></select><p id="g-cuenta" role="status"></p></div>
+  </div>
+  <div class="g-cuerpo">
+    <div id="g-indice" role="group" aria-label="Ir a una letra"></div>
+    <div id="g-lista" tabindex="-1" role="region" aria-label="Términos"></div>
+  </div>
+</dialog>
+<div id="definicion" role="status" hidden></div>
+
+<script src="js/ciclos.js"></script>
+</body>
+</html>
